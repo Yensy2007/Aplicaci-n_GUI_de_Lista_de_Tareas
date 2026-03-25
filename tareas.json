@@ -1,0 +1,10 @@
+[
+    {
+        "texto": "programacion",
+        "completada": true
+    },
+    {
+        "texto": "informe tecnico",
+        "completada": false
+    }
+]
